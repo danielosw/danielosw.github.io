@@ -3,7 +3,7 @@
 </script>
 
 <div class="mainer">
-    {@render children()}
+    {@render children?.()}
 </div>
 
 <style>

@@ -9,6 +9,9 @@
         Hello! I am Daniel Van Dalsem. I am currently a Senior studing Computer
         Science at the University of Kansas.
     </p>
+    <Carol>
+        <CarrolObject></CarrolObject>
+    </Carol>
 </main>
 
 <style>
